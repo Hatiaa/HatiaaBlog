@@ -14,7 +14,8 @@ timezone: ""
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://hatiaa.github.io/
+url: https://hatiaa.github.io/HatiaaBlog
+root: /HatiaaBlog/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -101,10 +102,10 @@ theme: butterfly
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: "git"
-  repo: git@github.com:Hatiaa/Hatiaa.github.io.git
-  branch: main
+# Deployed by GitHub Actions (.github/workflows/deploy.yml) to
+# https://hatiaa.github.io/HatiaaBlog/. Do not run `hexo deploy`: the old target
+# (Hatiaa/Hatiaa.github.io, main) is now the academic homepage repo.
+deploy: {}
 
 markdown:
   render:

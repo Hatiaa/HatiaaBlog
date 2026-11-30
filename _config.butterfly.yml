@@ -9,6 +9,7 @@ nav:
 
 # Menu 目錄
 menu:
+  Homepage: https://hatiaa.github.io/ || fas fa-user-graduate
   Home: / || fas fa-home
   Archives: /archives/ || fas fa-archive
   Tags: /tags/ || fas fa-tags
