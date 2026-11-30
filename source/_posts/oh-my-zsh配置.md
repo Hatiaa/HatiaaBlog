@@ -1,6 +1,6 @@
 ---
 title: Oh My Zsh 配置
-cover: /images/posts/oh-my-zsh-config/cover.jpg
+cover: /images/posts/oh-my-zsh-config/cover.webp
 date: 2026-06-08 22:54:14
 tags:
   - oh-my-zsh
@@ -41,7 +41,7 @@ chsh -s /bin/zsh
 
 注意：同意使用 Oh-my-zsh 的配置模板覆盖已有的 `.zshrc`。
 
-![](/images/posts/oh-my-zsh-config/202401012224221.png)
+![](/images/posts/oh-my-zsh-config/202401012224221.webp)
 
 ## **2 配置主题**
 
@@ -59,11 +59,11 @@ open ~/.zshrc
 ZSH_THEME="haoomz"
 ```
 
-![](/images/posts/oh-my-zsh-config/202401012235958.png)
+![](/images/posts/oh-my-zsh-config/202401012235958.webp)
 
 效果如下（`robbyrussell` → `haoomz`）：
 
-![](/images/posts/oh-my-zsh-config/202401012238625.png)
+![](/images/posts/oh-my-zsh-config/202401012238625.webp)
 
 ### **2.2 推荐主题**
 
@@ -73,7 +73,7 @@ ZSH_THEME="haoomz"
 cd ~/.oh-my-zsh/themes && ls
 ```
 
-![](/images/posts/oh-my-zsh-config/202401012242407.png)
+![](/images/posts/oh-my-zsh-config/202401012242407.webp)
 
 #### **2.2.1 powerlevel10k**
 
@@ -109,7 +109,7 @@ p10k configure
 
 [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) 是一个命令提示插件，当你输入命令时，会自动推测你可能需要输入的命令，按下右键可以快速采用建议。效果如下：
 
-![](/images/posts/oh-my-zsh-config/202401012250028.png)
+![](/images/posts/oh-my-zsh-config/202401012250028.webp)
 
 安装方式：把插件下载到本地的 `~/.oh-my-zsh/custom/plugins` 目录。
 
@@ -121,7 +121,7 @@ git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-m
 
 [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) 是一个命令语法校验插件，在输入命令的过程中，若指令不合法，则指令显示为红色，若指令合法就会显示为绿色。效果如下：
 
-![](/images/posts/oh-my-zsh-config/202401012252786.png)
+![](/images/posts/oh-my-zsh-config/202401012252786.webp)
 
 安装方式：把插件下载到本地的 `~/.oh-my-zsh/custom/plugins` 目录。
 
@@ -133,19 +133,19 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 
 `oh-my-zsh` 内置了 `z` 插件。`z` 是一个文件夹快捷跳转插件，对于曾经跳转过的目录，只需要输入最终目标文件夹名称，就可以快速跳转，避免再输入长串路径，提高切换文件夹的效率。效果如下：
 
-![](/images/posts/oh-my-zsh-config/202401012254065.png)
+![](/images/posts/oh-my-zsh-config/202401012254065.webp)
 
 #### **3.1.4 extract**
 
 `oh-my-zsh` 内置了 `extract` 插件。`extract` 用于解压任何压缩文件，不必根据压缩文件的后缀名来记忆压缩软件。使用 `x` 命令即可解压文件，效果如下：
 
-![](/images/posts/oh-my-zsh-config/202401012259966.png)
+![](/images/posts/oh-my-zsh-config/202401012259966.webp)
 
 #### **3.1.5 web-search**
 
 oh-my-zsh 内置了 `web-search` 插件。`web-search` 能让我们在命令行中使用搜索引擎进行搜索。使用`搜索引擎关键字+搜索内容` 即可自动打开浏览器进行搜索。效果如下：
 
-![](/images/posts/oh-my-zsh-config/202401012302476.png)
+![](/images/posts/oh-my-zsh-config/202401012302476.webp)
 
 ### **3.2 启用插件**
 
@@ -155,7 +155,7 @@ oh-my-zsh 内置了 `web-search` 插件。`web-search` 能让我们在命令行�
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting z extract web-search)
 ```
 
-![](/images/posts/oh-my-zsh-config/202401012304774.png)
+![](/images/posts/oh-my-zsh-config/202401012304774.webp)
 
 **提示**
 
@@ -206,7 +206,7 @@ unproxy () {
 
 这里假设本地代理的端口是`1089`。
 
-![](/images/posts/oh-my-zsh-config/202401012307093.png)
+![](/images/posts/oh-my-zsh-config/202401012307093.webp)
 
 以后在使用 `git` 等命令之前，只需要在终端中输入 `proxy` 命令，即可使用本地代理。
 

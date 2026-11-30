@@ -1,6 +1,6 @@
 ---
 title: Hatiaa Yu 的第一篇Blog
-cover: /images/posts/hatiaa-yu-first-blog/cover.jpg
+cover: /images/posts/hatiaa-yu-first-blog/cover.webp
 tags: []
 id: "18"
 categories:
@@ -14,7 +14,7 @@ date: 2024-04-24 00:12:23
 
 两年以来坐在电脑前，面向 CSDN, StackOverflow 以及 [ChatGPT](http://chat.openai.com) 编程，于是今天终于想起要在自己的一片空间里留下一些足迹，让我的成长有迹可循，也是致敬在键盘上起舞的程序员。
 
-![](/images/posts/hatiaa-yu-first-blog/programming.png)
+![](/images/posts/hatiaa-yu-first-blog/programming.webp)
 
 或许要感谢软工课加入了考试，让我看到软件开发行业纵然只有几十年的发展时间，却是如此生机盎然。敏捷开发、代码自文档化……原来程序员不只是对着电脑枯坐 debug，更有不断迸发的思想火花，给软件开发添砖加瓦，于是成为有迹可循的规范。
 
